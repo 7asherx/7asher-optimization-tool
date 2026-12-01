@@ -1,5 +1,5 @@
 {
-  "version": "1.1.24",
-  "notes": "تحديث 1.1.24: إشعارات صغيرة غير مزعجة مع زر جرس في الشريط العلوي يحفظ كل الإشعارات، وصفحة NVIDIA ما عادت تقفز لأعلى عند اختيار إعداد، وبطاقات الصفحة الرئيسية بنفس الحجم ومتوسّطة، وخلفية 7asher أوضح (4K)، وشريط التحديد أنحف. + Update 1.1.24: small unobtrusive notifications with a bell button in the top bar that keeps them all, the NVIDIA page no longer jumps to the top when you pick a preset, home tiles equal size and centered, a sharper 7asher wallpaper (4K), and a slimmer selection bar.",
+  "version": "1.1.25",
+  "notes": "تحديث 1.1.25: التعديلات التي لا تناسب جهازك تظهر الآن «غير متوافق وتم تخطيه» بدل رسالة خطأ، وأيقونة جديدة بكل المقاسات، ورسالة واضحة إذا تعذّر التحديث التلقائي. + Update 1.1.25: tweaks that do not suit your PC now show as not compatible and skipped instead of an error, a new icon in every size, and a clear message if the automatic update cannot finish.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe"
 }

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.23",
-  "notes": "تحديث 1.1.23: إزالة أي تعديل يمس بطاقة الواي فاي أو إعدادات اتصالها (Gaming network adapter settings وDisable network adapter power saving وTurn off automatic Wi-Fi network sharing)، وإرجاعها تلقائياً لمن طبّقها سابقاً، و«الوضع السهل» لا يغيّر الواي فاي أبداً. + تحديث أمتن: يُثبَّت التحديث داخل مجلد البرنامج نفسه ويُسجَّل في ملف سجل. + Update 1.1.23: removed every tweak that touches the Wi-Fi adapter or its connection settings (quietly reverted for anyone who applied them), Easy Mode never edits Wi-Fi, and a more reliable auto-update that installs into the app's own folder and writes a log. If the update popup keeps showing, install this version once by hand.",
+  "version": "1.1.24",
+  "notes": "تحديث 1.1.24: إشعارات صغيرة غير مزعجة مع زر جرس في الشريط العلوي يحفظ كل الإشعارات، وصفحة NVIDIA ما عادت تقفز لأعلى عند اختيار إعداد، وبطاقات الصفحة الرئيسية بنفس الحجم ومتوسّطة، وخلفية 7asher أوضح (4K)، وشريط التحديد أنحف. + Update 1.1.24: small unobtrusive notifications with a bell button in the top bar that keeps them all, the NVIDIA page no longer jumps to the top when you pick a preset, home tiles equal size and centered, a sharper 7asher wallpaper (4K), and a slimmer selection bar.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe"
 }

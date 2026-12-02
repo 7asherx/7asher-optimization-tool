@@ -1,11 +1,11 @@
 {
-  "version": "1.1.28",
+  "version": "1.1.29",
   "date": "2026-12-02",
-  "notes": "تحديث 1.1.28: مساعد التحديث يعمل الآن مخفياً بالكامل بدون نوافذ سوداء، ويضمن إغلاق البرنامج قبل التبديل، وصفحة تحميل جديدة تعرض النسخة الحالية دائماً. + Update 1.1.28: the updater now runs fully hidden with no black windows and makes sure the app closes before swapping, plus a new download page that always shows the current version.",
+  "notes": "تحديث 1.1.29: إصلاح نظام التحديث من داخل البرنامج — يعمل الآن بصمت وبدون أي نوافذ سوداء، ويعيد تشغيل البرنامج تلقائياً بعد التحديث. + Update 1.1.29: fixed the in-app updater — it now runs silently with no black windows and restarts the app automatically after updating.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
   "patch": {
     "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/patch/app.asar.gz",
-    "sha256": "7d95cc7cdb78d27bb9f547a288fc6188b44f00623bf5b7de826c782e4e79c70d",
+    "sha256": "e24d763ddf8cf2bd6f28f3a6d696b7f884b3c622e46c307e18aab257b0e32653",
     "base": "1.1.26"
   }
 }

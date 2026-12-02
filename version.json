@@ -1,5 +1,5 @@
 {
-  "version": "1.1.25",
-  "notes": "تحديث 1.1.25: التعديلات التي لا تناسب جهازك تظهر الآن «غير متوافق وتم تخطيه» بدل رسالة خطأ، وأيقونة جديدة بكل المقاسات، ورسالة واضحة إذا تعذّر التحديث التلقائي. + Update 1.1.25: tweaks that do not suit your PC now show as not compatible and skipped instead of an error, a new icon in every size, and a clear message if the automatic update cannot finish.",
+  "version": "1.1.26",
+  "notes": "تحديث 1.1.26: إزالة تعديلات الشبكة التي قد تسبب انقطاع الاتصال (IPv6 وتغيير DNS وMSI للشبكة وتحسينات TCP وغيرها) مع إرجاعها تلقائياً لمن طبّقها، ومحدّث تلقائي أقوى يعمل من داخل البرنامج، وتحسين مظهر البرنامج. + Update 1.1.26: removed network tweaks that could drop the connection (IPv6, DNS changes, network MSI, TCP tweaks and more) and quietly restore them for anyone who applied them, a sturdier in-app updater, and a refined look.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe"
 }

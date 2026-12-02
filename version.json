@@ -1,11 +1,6 @@
 {
-  "version": "1.1.30",
-  "date": "2026-12-02",
-  "notes": "تحديث 1.1.30: إزالة كل تعديلات وخدمات الشبكة من البرنامج، وأي تعديل شبكة كان مطبّقاً سابقاً يُرجع تلقائياً لوضع ويندوز الأصلي بدون أي إجراء منك. + Update 1.1.30: all network tweaks and network services were removed from the app; any that were applied before are automatically restored to the Windows defaults.",
-  "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "patch": {
-    "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/patch/app.asar.gz",
-    "sha256": "627907081b391df2830d417f37b94053b9cfa392348c112f023d0e9db4151eef",
-    "base": "1.1.26"
-  }
+  "version": "1.1.31",
+  "date": "2026-12-03",
+  "notes": "تحديث 1.1.31: إصلاح جذري لمشكلة انقطاع النت بعد إعادة التشغيل (البرنامج يرجّع فقط ما طبّقه هو)، وإضافة تعديلات NVIDIA جديدة وخيارات متقدمة للخبراء (مطفية افتراضياً وبتحذير)، وتقوية حماية البرنامج، ومحدّث صامت بدون أي نوافذ. + Update 1.1.31: fixes the internet-drop-after-restart issue (the app now only restores what it applied), adds new NVIDIA tweaks and expert options (off by default, warned), hardens licensing, and a fully silent updater.",
+  "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe"
 }

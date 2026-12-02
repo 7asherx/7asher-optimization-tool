@@ -1,5 +1,10 @@
 {
-  "version": "1.1.26",
-  "notes": "تحديث 1.1.26: إزالة تعديلات الشبكة التي قد تسبب انقطاع الاتصال (IPv6 وتغيير DNS وMSI للشبكة وتحسينات TCP وغيرها) مع إرجاعها تلقائياً لمن طبّقها، ومحدّث تلقائي أقوى يعمل من داخل البرنامج، وتحسين مظهر البرنامج. + Update 1.1.26: removed network tweaks that could drop the connection (IPv6, DNS changes, network MSI, TCP tweaks and more) and quietly restore them for anyone who applied them, a sturdier in-app updater, and a refined look.",
-  "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe"
+  "version": "1.1.27",
+  "notes": "تحديث 1.1.27: تأكيد «تطبيق الكل» يظهر فوراً، وتبديل ملفات البايوس بدون إعادة تحميل الصفحة، وعرض هيكل متحرك أثناء تحميل الصفحات، وإصلاح ترتيب النصوص العربية مع الكلمات الإنجليزية، وإصلاح لون الأزرار الأساسية، وزر «من الموقع» في نافذة التحديث. + Update 1.1.27: instant \"Apply all\" confirmation, BIOS profile switching without a page reload, animated placeholders while pages load, correct Arabic/English text order, fixed primary button colours, and a \"Download from website\" button in the update window.",
+  "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
+  "patch": {
+    "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/patch/app.asar.gz",
+    "sha256": "2394723deddbf1b3c54d30a902b7532721e674af82616c60a11a3114fd486041",
+    "base": "1.1.26"
+  }
 }

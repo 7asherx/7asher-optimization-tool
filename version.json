@@ -1,11 +1,11 @@
 {
-  "version": "1.1.27",
-  "notes": "تحديث 1.1.27: تأكيد «تطبيق الكل» يظهر فوراً، وتبديل ملفات البايوس بدون إعادة تحميل الصفحة، وعرض هيكل متحرك أثناء تحميل الصفحات، وإصلاح ترتيب النصوص العربية مع الكلمات الإنجليزية، وإصلاح لون الأزرار الأساسية، وزر «من الموقع» في نافذة التحديث. + Update 1.1.27: instant \"Apply all\" confirmation, BIOS profile switching without a page reload, animated placeholders while pages load, correct Arabic/English text order, fixed primary button colours, and a \"Download from website\" button in the update window.",
+  "version": "1.1.28",
+  "date": "2026-12-02",
+  "notes": "تحديث 1.1.28: مساعد التحديث يعمل الآن مخفياً بالكامل بدون نوافذ سوداء، ويضمن إغلاق البرنامج قبل التبديل، وصفحة تحميل جديدة تعرض النسخة الحالية دائماً. + Update 1.1.28: the updater now runs fully hidden with no black windows and makes sure the app closes before swapping, plus a new download page that always shows the current version.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
   "patch": {
     "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/patch/app.asar.gz",
-    "sha256": "2394723deddbf1b3c54d30a902b7532721e674af82616c60a11a3114fd486041",
+    "sha256": "7d95cc7cdb78d27bb9f547a288fc6188b44f00623bf5b7de826c782e4e79c70d",
     "base": "1.1.26"
-  },
-  "date": "2026-12-02"
+  }
 }

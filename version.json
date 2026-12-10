@@ -1,8 +1,8 @@
 {
-  "version": "1.1.31",
-  "date": "2026-12-03",
-  "notes": "تحديث 1.1.31: إصلاح جذري لمشكلة انقطاع النت بعد إعادة التشغيل (البرنامج يرجّع فقط ما طبّقه هو)، وإضافة تعديلات NVIDIA جديدة وخيارات متقدمة للخبراء (مطفية افتراضياً وبتحذير)، وتقوية حماية البرنامج، ومحدّث صامت بدون أي نوافذ. + Update 1.1.31: fixes the internet-drop-after-restart issue (the app now only restores what it applied), adds new NVIDIA tweaks and expert options (off by default, warned), hardens licensing, and a fully silent updater.",
+  "version": "1.1.32",
+  "date": "2026-12-10",
+  "notes": "تحديث 1.1.32: إصلاح مشكلة انقطاع الواي فاي والإنترنت والبلوتوث بعد إعادة التشغيل عند استخدام \"تطبيق الكل\" — تمت إزالة التعديلات المسببة وقسم الشبكة بالكامل، ويقوم البرنامج تلقائياً بإرجاعها إن كان قد طبقها على جهازك (أعد تشغيل الجهاز بعد التحديث). خدمة البلوتوث لم تعد في قائمة الخدمات وتتم إعادتها لوضعها الافتراضي. إصلاح التحديث التلقائي داخل البرنامج. + Update 1.1.32: fixes Wi-Fi, internet and Bluetooth not working after a restart following \"Apply all\" — the tweaks responsible and the whole Network section are removed, and the app automatically undoes them if it applied them on your PC (restart after updating). Bluetooth Support is no longer in the Services list and is restored to its default. Fixes in-app updates.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "7b891ede331d38de50d79eab07b07ff354c9f94212649da5ef52bf7643fd458b",
-  "sig": "D06w5BGH8hmZUnrewIRcwiyrfhdfsc7uiLB4RTTQ_yhzcOraJdX9iY-e7Yyy5nV7winiDrQl5uBsYE4nJf5uJg"
+  "sha256": "6b2963ecbe9d20907050f4075ffc5abee02f6f4b4f161ca4fa972cecc4da951a",
+  "sig": "O9yrk4n8A9XRFNCY5bLuIWAr4uSIj7_aGMD7aen7X4IS23a8yYy5e44_9wTc3479ClH0JLMuRAAro_nE_PcYMA"
 }

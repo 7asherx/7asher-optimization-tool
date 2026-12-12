@@ -1,8 +1,8 @@
 {
-  "version": "1.1.33",
-  "date": "2026-12-10",
-  "notes": "تحديث 1.1.33: إصلاح مشكلة تعليق سطح المكتب وعدم استجابته بعد تطبيق التحسينات وإعادة التشغيل — تمت إزالة التعديلات المسببة، ويقوم البرنامج تلقائياً بإرجاعها إن كان قد طبقها على جهازك (أعد تشغيل الجهاز بعد التحديث). يشمل أيضاً إصلاحات الواي فاي والإنترنت والبلوتوث من الإصدار السابق. + Update 1.1.33: fixes the desktop hanging / not responding after applying tweaks and restarting — the tweaks responsible are removed, and the app automatically undoes them if it applied them on your PC (restart after updating). Also includes the Wi-Fi, internet and Bluetooth fixes from the previous version.",
+  "version": "1.1.34",
+  "date": "2026-12-12",
+  "notes": "تحديث 1.1.34: حماية أقوى للبرنامج — ملفات البرنامج الآن مقفلة ضد التعديل والتلاعب، وأي نسخة معدّلة (كراك) ترفض العمل. لا تغيير في طريقة الاستخدام، وتفعيلك الحالي يبقى كما هو. + Update 1.1.34: stronger protection — the app's files are now tamper-locked and any modified (cracked) copy refuses to run. No change in how you use it; your current activation stays as it is.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "44d51968dca690124bf0e8b9c28857be6b3f8a60b335618bf4daa80a0409a873",
-  "sig": "hiPn1n29idonMZEZXiDAWqBc1Zeil5f37wCC6nYeLrmzJohmZCNx97FymngHqXUqA9d3Mk01wAt4Los6JZcqew"
+  "sha256": "8b923866fcceb0872f357d1b5c80ea6bff1fc7fa2b5122ad165bc066433550df",
+  "sig": "OM2NqchpoUr7rXRJuHX_Mq1kqkrRZVpIRMTxsycwDoZRxKH1aFca0DyYGxzF5Q7bam2-aV0Wz2AhXHd_P7tEsA"
 }

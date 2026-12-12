@@ -1,8 +1,8 @@
 {
-  "version": "1.1.35",
-  "date": "2026-12-12",
-  "notes": "تحديث 1.1.35: تحسينات في نظام تفعيل الأكواد وإدارة التراخيص (يرسل البرنامج مواصفات الجهاز عند التفعيل لحماية الكود من المشاركة). لا يتطلب أي إجراء منك، وتفعيلك الحالي يبقى كما هو. + Update 1.1.35: improvements to code activation and license management (the app sends the PC's hardware summary when activating so a code can't be silently shared). Nothing to do on your side; your current activation stays as it is.",
+  "version": "1.1.36",
+  "date": "2026-12-13",
+  "notes": "تفعيل ذاتي: اشترِ الكود من المتجر وفعّل بنفسك مباشرة بدون إرسال رقم الجهاز + Update 1.1.36: Self-service activation - buy a code and activate yourself, no Machine ID step.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "ef04336160c5cb13f69ef122a137c4138d2ae76afb224446e89daaafbef68f01",
-  "sig": "WdOluaFy2FgCsmdRLe-CcJVQK3WPxiO3tsnSGkeuT74zn7lqaX6soRaQYANmJrRJj-pGYzz1fq8zHcjeflimtg"
+  "sha256": "5cf7cc982e8dd086ddf941db46fd23c19e70974de2d5bf073ea0f2e2c27f943b",
+  "sig": "VD_sZbH0UUNu2GUapCqfQ21fgFqeuLE0Zujp-1phb53MSsCKrX-wapStxgcLAcwjDXM6SI_c1wEShBDI7h1Vng"
 }

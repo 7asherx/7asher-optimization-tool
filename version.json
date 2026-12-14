@@ -1,8 +1,8 @@
 {
-  "version": "1.1.37",
-  "date": "2026-12-14",
-  "notes": "خيار جديد: تشغيل البرنامج تلقائياً مع ويندوز (من الإعدادات)، وإزالة رقم الجهاز من الإعدادات، وتنبيه لأصحاب الأكواد القديمة + Update 1.1.37: New Start with Windows option in Settings, Machine ID removed from Settings, clear notice for old-format codes.",
+  "version": "1.1.38",
+  "date": "2026-12-15",
+  "notes": "إصلاح: زبون دافع ما يعلق عليه قفل الساعة بعد تصحيح وقت الجهاز + Update 1.1.38: Fix - a paying customer is no longer locked out by the clock check after correcting the PC time.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "d17088b557a39f06ea6c991a6f4af8cada8e3bb5b357c5a91ebbb9a7b2cc3682",
-  "sig": "hb4gTyTmcZxXCpHgiB0sWJvZx8xeLzXE7txC5XERhynNEdWUN2XXkLZqfK-8DzrrYvNfgbMs992bCSvCvVV9dA"
+  "sha256": "cbf47549208d1141c29c71fa2c6997cb574b82a44da93f993c8317a5c4102570",
+  "sig": "Y4l7Zd-YzXLwK3CvWHUK5sdxBAhdamRStXPwCdd7lnm64GA8kUs-UKVbeQ4Br6H9kDNn6y933KgeVMx0TPvWLw"
 }

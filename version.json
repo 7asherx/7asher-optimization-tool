@@ -1,8 +1,8 @@
 {
-  "version": "1.1.36",
-  "date": "2026-12-13",
-  "notes": "تفعيل ذاتي: اشترِ الكود من المتجر وفعّل بنفسك مباشرة بدون إرسال رقم الجهاز + Update 1.1.36: Self-service activation - buy a code and activate yourself, no Machine ID step.",
+  "version": "1.1.37",
+  "date": "2026-12-14",
+  "notes": "خيار جديد: تشغيل البرنامج تلقائياً مع ويندوز (من الإعدادات)، وإزالة رقم الجهاز من الإعدادات، وتنبيه لأصحاب الأكواد القديمة + Update 1.1.37: New Start with Windows option in Settings, Machine ID removed from Settings, clear notice for old-format codes.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "5cf7cc982e8dd086ddf941db46fd23c19e70974de2d5bf073ea0f2e2c27f943b",
-  "sig": "VD_sZbH0UUNu2GUapCqfQ21fgFqeuLE0Zujp-1phb53MSsCKrX-wapStxgcLAcwjDXM6SI_c1wEShBDI7h1Vng"
+  "sha256": "d17088b557a39f06ea6c991a6f4af8cada8e3bb5b357c5a91ebbb9a7b2cc3682",
+  "sig": "hb4gTyTmcZxXCpHgiB0sWJvZx8xeLzXE7txC5XERhynNEdWUN2XXkLZqfK-8DzrrYvNfgbMs992bCSvCvVV9dA"
 }

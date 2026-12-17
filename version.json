@@ -1,8 +1,8 @@
 {
-  "version": "1.1.38",
-  "date": "2026-12-15",
-  "notes": "إصلاح: زبون دافع ما يعلق عليه قفل الساعة بعد تصحيح وقت الجهاز + Update 1.1.38: Fix - a paying customer is no longer locked out by the clock check after correcting the PC time.",
+  "version": "1.1.39",
+  "date": "2026-12-17",
+  "notes": "إصلاح مساعد 7asherAI (خطأ HTTP 413 / المساعد مشغول) + Update 1.1.39: Fixed 7asherAI \"busy (HTTP 413)\" error by sending smaller requests.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "cbf47549208d1141c29c71fa2c6997cb574b82a44da93f993c8317a5c4102570",
-  "sig": "Y4l7Zd-YzXLwK3CvWHUK5sdxBAhdamRStXPwCdd7lnm64GA8kUs-UKVbeQ4Br6H9kDNn6y933KgeVMx0TPvWLw"
+  "sha256": "3b0ed542247ba3761c3b4e72537b2f5b4a9e861b91c941c6717153521097e25e",
+  "sig": "fPu289R1VJO66ZgODCzYJ_9s-hk972o6h36zFSEJsWjCs2yiF-IoS7wiIHd5MetFKxqvEI882psQ1R9EOAzSmA"
 }

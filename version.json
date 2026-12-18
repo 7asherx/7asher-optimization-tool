@@ -1,8 +1,8 @@
 {
-  "version": "1.1.39",
-  "date": "2026-12-17",
-  "notes": "إصلاح مساعد 7asherAI (خطأ HTTP 413 / المساعد مشغول) + Update 1.1.39: Fixed 7asherAI \"busy (HTTP 413)\" error by sending smaller requests.",
+  "version": "1.1.40",
+  "date": "2026-12-18",
+  "notes": "يعمل البرنامج الآن بدون صلاحيات المسؤول ويطلب موافقة ويندوز فقط عند تطبيق تعديل، وإزالة تعديلات تضعف حماية ويندوز، وإصلاحات أمنية وإصلاح مساعد 7asherAI + Update 1.1.40: App now starts without administrator rights and asks Windows for approval only when a change needs it, removed tweaks that weaken Windows security, security hardening, 7asherAI fix.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "3b0ed542247ba3761c3b4e72537b2f5b4a9e861b91c941c6717153521097e25e",
-  "sig": "fPu289R1VJO66ZgODCzYJ_9s-hk972o6h36zFSEJsWjCs2yiF-IoS7wiIHd5MetFKxqvEI882psQ1R9EOAzSmA"
+  "sha256": "d340b5dfe0073621c749cf3cf1f1a0a629d2ccb2a7756a1595d7de202e4172d3",
+  "sig": "Zac3wUb9tATEwVf6AuIgoKg96yHeILiK-65ghQF3cvxb2yK9dA43a137M0cuQ5mlMsQOW-YX08UAZ8xe1JE-hQ"
 }

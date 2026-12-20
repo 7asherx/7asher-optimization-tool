@@ -1,8 +1,8 @@
 {
-  "version": "1.1.40",
-  "date": "2026-12-18",
-  "notes": "يعمل البرنامج الآن بدون صلاحيات المسؤول ويطلب موافقة ويندوز فقط عند تطبيق تعديل، وإزالة تعديلات تضعف حماية ويندوز، وإصلاحات أمنية وإصلاح مساعد 7asherAI + Update 1.1.40: App now starts without administrator rights and asks Windows for approval only when a change needs it, removed tweaks that weaken Windows security, security hardening, 7asherAI fix.",
+  "version": "1.1.41",
+  "date": "2026-12-20",
+  "notes": "زر الإغلاق يخفي البرنامج في أيقونة النظام قرب الساعة بدل إنهائه، وتحسينات جديدة (إيقاف SysMain والبحث والتليمتري وVirtual Machine Platform وDynamic P-state وHPET) وتنظيف آمن لمخزن مكونات ويندوز + Update 1.1.41: Close button now hides the app to the system tray, new tweaks (SysMain, Search indexing, telemetry service, Virtual Machine Platform, NVIDIA dynamic P-state, forced HPET, AI Components Host) and a safe Windows component store cleanup action.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "d340b5dfe0073621c749cf3cf1f1a0a629d2ccb2a7756a1595d7de202e4172d3",
-  "sig": "Zac3wUb9tATEwVf6AuIgoKg96yHeILiK-65ghQF3cvxb2yK9dA43a137M0cuQ5mlMsQOW-YX08UAZ8xe1JE-hQ"
+  "sha256": "b347ee2a5723e1440670f0f018ce4d6253d8406b9a843250a61f349f7a01a8f4",
+  "sig": "bT1uQVPuyBFSugvo_pqtMZ2MoVSI-r1QSQRU6r8cL0jKvg0CTPRi4wdeiNJy7v4n3g08iW3C4XNyZbTZIzl0Qw"
 }

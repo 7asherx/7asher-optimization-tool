@@ -1,8 +1,8 @@
 {
-  "version": "1.1.41",
-  "date": "2026-12-20",
-  "notes": "زر الإغلاق يخفي البرنامج في أيقونة النظام قرب الساعة بدل إنهائه، وتحسينات جديدة (إيقاف SysMain والبحث والتليمتري وVirtual Machine Platform وDynamic P-state وHPET) وتنظيف آمن لمخزن مكونات ويندوز + Update 1.1.41: Close button now hides the app to the system tray, new tweaks (SysMain, Search indexing, telemetry service, Virtual Machine Platform, NVIDIA dynamic P-state, forced HPET, AI Components Host) and a safe Windows component store cleanup action.",
+  "version": "1.1.42",
+  "date": "2026-12-22",
+  "notes": "تصميم جديد موحّد بالكامل، و15 فيديو شرح داخل البرنامج، وصفحة تعديلات واحدة بأسماء إنجليزية وأوصاف عربية، وأسئلة تغيّر قراراتك وتعيد التعديلات عند تغيير إجاباتك، وصفحة ألعاب جديدة مع إعدادات NVIDIA لكل لعبة، ودليل البايوس الذكي (لا يغيّر البايوس بنفسه)، وإصلاح المساعد الذكي وقائمة MSI + Update 1.1.42: New unified design, 15 in-app explainer videos, one Tweaks page (English names, Arabic descriptions), questions that change your plan and revert tweaks when your answers change, new Games page with per-game NVIDIA settings, Smart BIOS Advisor (never changes the BIOS itself), AI assistant and MSI list fixes.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "b347ee2a5723e1440670f0f018ce4d6253d8406b9a843250a61f349f7a01a8f4",
-  "sig": "bT1uQVPuyBFSugvo_pqtMZ2MoVSI-r1QSQRU6r8cL0jKvg0CTPRi4wdeiNJy7v4n3g08iW3C4XNyZbTZIzl0Qw"
+  "sha256": "0b270c21b2cd3e78cb3ba69d6b0fdb41a47b5916c8b81fba93142d5d652fe3af",
+  "sig": "_m3PE0ll53qBcce5PfiSXarmOLS7XYAUa9xqk4EPgzzvgV77WL-A5moO7ZZjsdZ5gVNCqWKPiizLdVtEFeKZvQ"
 }

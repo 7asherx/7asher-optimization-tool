@@ -3,6 +3,6 @@
   "date": "2026-12-22",
   "notes": "تصميم جديد موحّد بالكامل، و15 فيديو شرح داخل البرنامج، وصفحة تعديلات واحدة بأسماء إنجليزية وأوصاف عربية، وأسئلة تغيّر قراراتك وتعيد التعديلات عند تغيير إجاباتك، وصفحة ألعاب جديدة مع إعدادات NVIDIA لكل لعبة، ودليل البايوس الذكي (لا يغيّر البايوس بنفسه)، وإصلاح المساعد الذكي وقائمة MSI + Update 1.1.42: New unified design, 15 in-app explainer videos, one Tweaks page (English names, Arabic descriptions), questions that change your plan and revert tweaks when your answers change, new Games page with per-game NVIDIA settings, Smart BIOS Advisor (never changes the BIOS itself), AI assistant and MSI list fixes.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "0b270c21b2cd3e78cb3ba69d6b0fdb41a47b5916c8b81fba93142d5d652fe3af",
-  "sig": "_m3PE0ll53qBcce5PfiSXarmOLS7XYAUa9xqk4EPgzzvgV77WL-A5moO7ZZjsdZ5gVNCqWKPiizLdVtEFeKZvQ"
+  "sha256": "d08dfcef15d3650e19029c62b231e9a138e4e7db6dd1625b90192093ef1e221a",
+  "sig": "QImjBzPTKBI17MyyDsekV86KctienxLbt6WZXtDWSL1RBpxC9s99XXUOrf0VGJNisMC57FYHVuOTtjT9lINq1g"
 }

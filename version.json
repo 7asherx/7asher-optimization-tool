@@ -1,8 +1,8 @@
 {
-  "version": "1.1.44",
-  "date": "2026-12-22",
-  "notes": "صورة جهازك (كيس أو لابتوب) في الرئيسية، وتصميم مسطّح بدون مربعات داخل مربعات، والبرنامج يشتغل كمسؤول دائماً (وتشغيله مع ويندوز أيضاً)، وإصلاح زر تغيير الخلفية، وصور أغلفة الألعاب بجودة عالية، وزر تطبيق كل المعروض في التعديلات المتقدمة، ومساعد 7asherAI تحت الصيانة مؤقتاً + Update 1.1.44: Your PC picture (case or laptop) on Home, flat design with no boxes inside boxes, the app always runs as administrator (including at Windows startup), wallpaper button fix, high-quality game covers, an 'Apply all shown' button in Advanced tweaks, and 7asherAI is temporarily under maintenance",
+  "version": "1.1.45",
+  "date": "2026-12-23",
+  "notes": "واجهة جديدة: شاشة افتتاحية، انتقالات سلسة بدون تحميل، أوضاع اللغة (عربي / إنجليزي / الاثنين)، تسريع أسرع مع استعادة تعيد فتح البرامج، 7asherAI يعمل على جهازك، تحديد عدة تعديلات وتطبيقها دفعة واحدة، سحب النافذة للحافة مثل أي برنامج، وتنظيم جديد للنسخة المجانية والمميزة + Update 1.1.45: New interface with intro and smooth page transitions without loaders, Arabic / English / both language modes, faster Boost with a Restore that reopens your apps, on-device 7asherAI, multi-select tweaks applied at once, window snapping like any Windows app, and a new Free / Premium layout.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "0032fb567862242170f9fe62ed25707fbdfb35aaaa63deb187ddb9e19da283ab",
-  "sig": "nM3wbiGr2nOf7gzLySKQ8z-56_ZebrGmeSbTkdPXU8Djjm-Y2MS8yGzn_Tl8iykauDwBGAiCHW6GtODJ2i3E5Q"
+  "sha256": "3790f9a50277b25113b9134f8d67b4c08cb6c348527db1340d95650421ff99f7",
+  "sig": "rE6IpyjtY8_8saUqdRrny9EY0ocqRd-d5IT3MB5-WfHTWRGYyPASLO-kFsnSHnIq80IJRIfP3SDf5JQ3d4AKIg"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "1.1.46",
-  "date": "2026-12-23",
-  "notes": "البرنامج أسرع بكثير: كل الصفحات تفتح فوراً، وفحص التعديلات أسرع بأضعاف. اختر التطبيق اللي تبغي التركيز عليه وقت التسريع، وأضف ألعابك بنفسك (للنسخة المميزة)، وصفحة تعديلات جديدة ومرتبة مع سبب واضح لو تعذّر أي تعديل، وزر واتساب للمساعدة، وعرض مرتب للرئيسية بكل أحجام النافذة + Update 1.1.46: Much faster: every page opens instantly and the tweak check takes a fraction of the time. Choose the app Boost should focus on, add your own games (Premium), a new compact Tweaks page with a clear reason if a tweak cannot be applied, a WhatsApp help button, and a Home page that stays readable at every window size.",
+  "version": "1.1.47",
+  "date": "2026-12-25",
+  "notes": "فحص جديد بالكامل: اختر هدفك، والبرنامج يفحص جهازك قدامك ويعطيك قائمة وحدة باللي يناسبك. نافذة تثبيت جديدة، وصفحة «تحديث البرامج» تحدّث برامج جهازك (للنسخة المميزة)، وصفحة تعديلات أوضح تقول لك السبب لو تعديل ما ثبت. ومن هالنسخة البرنامج يحدّث نفسه لحاله أول ما تفتحه. + Update 1.1.47: A completely new scan: pick your goal, watch your PC being checked and get one list of what suits it. A new installer window, a \"Program updates\" page that updates the programs on your PC (Premium), and a clearer Tweaks page that tells you why a tweak did not stay on. From this version the app updates itself when you open it.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "14f8ea9755ffd4f5e45c096ebc57739065a4853700f9e44a3d052c35d4855124",
-  "sig": "loYeSZ-fhD-vZpMJGdiXybm-Ii1cBBlp6Ocw9gu7UkY4Qc24c3u98VWTbBmKjc1eglFU3jhrLUmok9_DvGhT6w"
+  "sha256": "9e5f6e11d1e8bb0fda6f1ad288d903334df05d493d00bc4e1c9c15c325e41c97",
+  "sig": "KOo4T88ifRgdY59IcIbP-sE47gb6Gl7nQH01geyky2WUmUlQyQD9vFXCc4X-KqFMI9VsWyrwY9s4wgcmYs5lHA"
 }

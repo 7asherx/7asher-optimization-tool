@@ -1,8 +1,8 @@
 {
-  "version": "1.1.48",
+  "version": "1.1.49",
   "date": "2026-12-26",
-  "notes": "واجهة أرتب: كل أداة لها مكان واحد، و12 بطاقة ملونة في الرئيسية. زر «تسريع» يشتغل بضغطة وحدة. الفحص يبدأ مباشرة. أسئلة برسومات كبيرة وتقدر تتخطى القائمة كاملة، والإعداد الموجّه باقي خطوة بخطوة. وجديد: أعلى معدل تحديث للشاشة، تشغيل Steam وDiscord مصغرين، بطاقة إعدادات لكل لعبة، وزر واحد لوضع MSI. + Update 1.1.48: A tidier app: every tool has one place, with 12 colour cards on Home. Boost starts with one press. The scan starts right away. Big picture questions you can skip a list at a time, and Guided setup is still here, step by step. New: highest screen refresh rate, Steam and Discord start minimized, a settings card for each game, and one button for MSI mode.",
+  "notes": "إصلاح مقاسات مربعات الأسئلة داخل البرنامج: الرسمة صارت تملا المربع والكلام في النص. ويشمل كل جديد 1.1.48: واجهة أرتب، زر «تسريع» بضغطة وحدة، أسئلة برسومات كبيرة، والإعداد الموجّه خطوة بخطوة. + Update 1.1.49: Fixed the size of the question cards in the app: drawings fill the card and text is centred. Includes everything new in 1.1.48: a tidier app, one-press Boost, big picture questions and step-by-step Guided setup.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "307e98dae9f0f0f37f74e1d2ddfdf7c734d26ee7dc3156f3107e14d6302611b5",
-  "sig": "Di-vaaYzvQt8hRgDQmOIc2VRHqM9neh9He-VX8qrPOhsiIXRQZoDKJxk5mkx7Qx28lGzhvEtdoyL7quIk4wdew"
+  "sha256": "dd801c332c88975588f34ca870312f700a7e4738922c53b04c98339d6615b0fc",
+  "sig": "BeV1ZX5txG46g0MlMGkNxdGK3Pecdp72VarzNSjPsLgWW_8CHZfBrYugJkvQkbxcrXo9VVub528UkiX94rilfQ"
 }

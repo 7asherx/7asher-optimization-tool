@@ -1,8 +1,8 @@
 {
-  "version": "1.1.47",
-  "date": "2026-12-25",
-  "notes": "فحص جديد بالكامل: اختر هدفك، والبرنامج يفحص جهازك قدامك ويعطيك قائمة وحدة باللي يناسبك. نافذة تثبيت جديدة، وصفحة «تحديث البرامج» تحدّث برامج جهازك (للنسخة المميزة)، وصفحة تعديلات أوضح تقول لك السبب لو تعديل ما ثبت. ومن هالنسخة البرنامج يحدّث نفسه لحاله أول ما تفتحه. + Update 1.1.47: A completely new scan: pick your goal, watch your PC being checked and get one list of what suits it. A new installer window, a \"Program updates\" page that updates the programs on your PC (Premium), and a clearer Tweaks page that tells you why a tweak did not stay on. From this version the app updates itself when you open it.",
+  "version": "1.1.48",
+  "date": "2026-12-26",
+  "notes": "واجهة أرتب: كل أداة لها مكان واحد، و12 بطاقة ملونة في الرئيسية. زر «تسريع» يشتغل بضغطة وحدة. الفحص يبدأ مباشرة. أسئلة برسومات كبيرة وتقدر تتخطى القائمة كاملة، والإعداد الموجّه باقي خطوة بخطوة. وجديد: أعلى معدل تحديث للشاشة، تشغيل Steam وDiscord مصغرين، بطاقة إعدادات لكل لعبة، وزر واحد لوضع MSI. + Update 1.1.48: A tidier app: every tool has one place, with 12 colour cards on Home. Boost starts with one press. The scan starts right away. Big picture questions you can skip a list at a time, and Guided setup is still here, step by step. New: highest screen refresh rate, Steam and Discord start minimized, a settings card for each game, and one button for MSI mode.",
   "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
-  "sha256": "9e5f6e11d1e8bb0fda6f1ad288d903334df05d493d00bc4e1c9c15c325e41c97",
-  "sig": "KOo4T88ifRgdY59IcIbP-sE47gb6Gl7nQH01geyky2WUmUlQyQD9vFXCc4X-KqFMI9VsWyrwY9s4wgcmYs5lHA"
+  "sha256": "307e98dae9f0f0f37f74e1d2ddfdf7c734d26ee7dc3156f3107e14d6302611b5",
+  "sig": "Di-vaaYzvQt8hRgDQmOIc2VRHqM9neh9He-VX8qrPOhsiIXRQZoDKJxk5mkx7Qx28lGzhvEtdoyL7quIk4wdew"
 }

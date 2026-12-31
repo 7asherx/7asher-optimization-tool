@@ -1,0 +1,8 @@
+{
+  "version": "1.1.50",
+  "date": "2026-12-31",
+  "notes": "تحسينات على حماية التفعيل وثبات البرنامج. المفعّلين ما يحتاجون يسوون شي. + Update 1.1.50: Stronger activation protection and stability. Nothing to do if you are already activated.",
+  "url": "https://github.com/7asherx/7asher-optimization-tool/raw/main/7asher-Optimization-Tool-Setup.exe",
+  "sha256": "b7e938ec9b0b07631d00f43630bce80083c9b0fd8bb7ddf79401e1397e5a1c0d",
+  "sig": "G3pHWscwc9sf-67nMJXdyEeLrgJWSw8mQKCXtHl4gkqE2P71ieq0xIKBc9sFX6yEDwZoZDSzw7wQ2xG0pxLmZQ"
+}
